@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://p16nibm2ctdy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sh265"]
+size = Vector2(32, 32)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_sh265"]
+size = Vector2(32, 32)
+
+[node name="Player" type="Player"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_sh265")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("PlaceholderTexture2D_sh265")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Hurtbox" type="Hurtbox" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox"]
+shape = SubResource("RectangleShape2D_sh265")
+debug_color = Color(1.20327e-06, 0.648411, 0.181674, 0.42)

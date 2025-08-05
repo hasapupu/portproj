@@ -1,0 +1,15 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = 4.1
+reloadable = true
+
+[libraries]
+linux.debug.x86_64 =     "res://../portfproj/target/debug/portfproj.so"
+linux.release.x86_64 =   "res://../portfproj/target/release/portfproj.so"
+windows.debug.x86_64 =   "res://../portfproj/target/debug/portfproj.dll"
+windows.release.x86_64 = "res://../portfproj/target/release/portfproj.dll"
+macos.debug =            "res://../portfproj/target/debug/portfproj.dylib"
+macos.release =          "res://../portfproj/target/release/portfproj.dylib"
+macos.debug.arm64 =      "res://../portfproj/target/debug/portfproj.dylib"
+macos.release.arm64 =    "res://../portfproj/target/release/portfproj.dylib"
+

@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://cdcw7rm41cdve"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7oip2"]
+size = Vector2(24, 24)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_3dk6v"]
+size = Vector2(25, 25)
+
+[node name="collectable" type="Node2D"]
+
+[node name="Hitbox" type="Hitbox" parent="."]
+hurt_type = "Collectable"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("RectangleShape2D_7oip2")
+debug_color = Color(0.996893, 0, 0.177575, 0.42)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("PlaceholderTexture2D_3dk6v")

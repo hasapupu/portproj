@@ -1,0 +1,11 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1754414293
+collectable.tscn::PackedScene::4988930485841297962::1754414227::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D/CompressedTexture2D::4910783963877165779::1754237584::1754237596::1::::<><><>0<>0<>4e0e70a7875b27ff5739a4380ac46987<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+player.tscn::PackedScene::1108412340585576394::1754414227::0::1::::<><><>0<>0<><>::
+rustgd.gdextension::GDExtension/GDExtension::5416848882670897185::1754240447::0::1::::<><><>0<>0<><>::
+test_platform.tscn::PackedScene::8143456779640588477::1754414227::0::1::::<><><>0<>0<><>::uid://p16nibm2ctdy::::res://player.tscn<>uid://cdcw7rm41cdve::::res://collectable.tscn
+::res://addons/::1754312259
+::res://addons/rust_auto_compile/::1754312259
+plugin.cfg::TextFile/TextFile::-1::1754312259::0::1::::<><><>0<>0<><>::
+rust_auto_compile.gd::GDScript/GDScript::52641033546236642::1754312259::0::1::::<>EditorPlugin<><>0<>1<><>::

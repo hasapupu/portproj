@@ -1,0 +1,10 @@
+Node2D
+CollisionShape2D
+Sprite2D
+Hitbox
+Node
+Hurtbox
+StaticBody2D
+Player
+Camera2D
+TestClass
